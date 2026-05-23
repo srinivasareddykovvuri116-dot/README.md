@@ -1,40 +1,56 @@
-<h1 align="center">Hi 👋, I'm K R S SRINIVASA REDDY</h1>
-<h3 align="center">AI Developer | Full Stack Developer | Open Source Contributor from India</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=srinivasareddykovvuri116-dot&label=Profile%20views&color=0e75b6&style=flat" alt="srinivasareddykovvuri116-dot" /> </p>
+# K R S Srinivasa Reddy
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=srinivasareddykovvuri116-dot" alt="srinivasareddykovvuri116-dot" /></a> </p>
+**AI Developer · Full Stack Engineer · Open Source Contributor**  
+📍 India &nbsp;|&nbsp; 📧 srinivasareddykovvuri116@gmail.com &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/rudra-satya-srinivasa-reddy-kovvuri-394a16325/)
 
-- 🔭 I’m currently working on **AI-powered surveillance systems and full-stack intelligent applications**
+[![Profile Views](https://komarev.com/ghpvc/?username=srinivasareddykovvuri116-dot&style=flat-square&color=0e75b6)](https://github.com/srinivasareddykovvuri116-dot)
 
-- 🌱 I’m currently learning **FastAPI, React, AI/ML, OpenCV, System Design, and Cloud Deployment**
+</div>
 
-- 👯 I’m looking to collaborate on **AI, Computer Vision, Open Source, and Full Stack Projects**
+---
 
-- 🤝 I’m looking for help with **Advanced AI model deployment and scalable backend architecture**
+## About
 
-- 👨‍💻 All of my projects are available at [Coming Soon](Coming Soon)
+I build intelligent, production-grade systems at the intersection of AI and full-stack engineering — from computer vision pipelines to scalable web applications. Currently focused on AI-powered surveillance systems and intelligent full-stack applications.
 
-- 📝 I regularly write articles on [Currently not publishing articles](Currently not publishing articles)
+- 🔭 **Building:** AI surveillance systems & full-stack intelligent applications  
+- 🌱 **Learning:** FastAPI · React · AI/ML · OpenCV · System Design · Cloud Deployment  
+- 🤝 **Collaborating on:** AI, Computer Vision, Open Source & Full Stack projects  
+- ⚡ **Fun fact:** I enjoy building futuristic AI systems and developer tools
 
-- 💬 Ask me about **Python, AI Projects, Computer Vision, React, FastAPI, Open Source, and Full Stack Development**
+---
 
-- 📫 How to reach me **srinivasareddykovvuri116@gmail.com**
+## Tech Stack
 
-- 📄 Know about my experiences [Resume coming soon](Resume coming soon)
+**Languages**  
+`Python` `JavaScript` `TypeScript` `Java` `C`
 
-- ⚡ Fun fact **I enjoy building futuristic AI systems and developer tools.**
+**AI / ML**  
+`TensorFlow` `OpenCV` `scikit-learn` `Pandas`
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/rudra-satya-srinivasa-reddy-kovvuri-394a16325/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/rudra-satya-srinivasa-reddy-kovvuri-394a16325/" height="30" width="40" /></a>
-</p>
+**Frontend**  
+`React` `Next.js` `Tailwind CSS` `HTML5` `CSS3` `Chart.js` `Figma` `Blender`
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://ifttt.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/ifttt/ifttt-ar21.svg" alt="ifttt" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+**Backend & Infra**  
+`FastAPI` `Django` `Flask` `Node.js` `Express.js` `MongoDB` `MySQL` `Firebase` `Linux` `Git` `Grafana` `Jest` `Postman` `IFTTT`
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=srinivasareddykovvuri116-dot&show_icons=true&locale=en&layout=compact" alt="srinivasareddykovvuri116-dot" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=srinivasareddykovvuri116-dot&show_icons=true&locale=en" alt="srinivasareddykovvuri116-dot" /></p>
+## GitHub Stats
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=srinivasareddykovvuri116-dot&" alt="srinivasareddykovvuri116-dot" /></p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=srinivasareddykovvuri116-dot&show_icons=true&theme=default&hide_border=true&count_private=true" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=srinivasareddykovvuri116-dot&layout=compact&hide_border=true&theme=default" height="160" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=srinivasareddykovvuri116-dot&hide_border=true" />
+</div>
+
+---
+
+<div align="center">
+  <i>Open to interesting problems. Let's build something impactful.</i>
+</div>
