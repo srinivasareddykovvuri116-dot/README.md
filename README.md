@@ -54,3 +54,5 @@ I build intelligent, production-grade systems at the intersection of AI and full
 <div align="center">
   <i>Open to interesting problems. Let's build something impactful.</i>
 </div>
+
+https://ai.studio/apps/7133e455-509f-4a5b-9754-9baacbe52c58?fullscreenApplet=true
